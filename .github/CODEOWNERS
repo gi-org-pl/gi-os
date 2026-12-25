@@ -1,0 +1,7 @@
+# By default, only backend developers should review changes
+*           @gi-org-pl/backs
+
+# Files and directories required to be reviewed by the admins
+/.github/   @gi-org-pl/admins
+/.gitignore @gi-org-pl/admins
+/Dockerfile @gi-org-pl/admins
